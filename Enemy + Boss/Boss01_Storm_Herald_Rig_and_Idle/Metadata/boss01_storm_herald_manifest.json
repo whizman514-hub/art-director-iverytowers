@@ -1,0 +1,608 @@
+{
+  "project": "Matchmancer: Soulstream Siege",
+  "asset_id": "boss01_storm_herald",
+  "rig_sheet": "Art/Enemies/Storm_Herald/Rig/boss01_storm_herald_rig_parts_sheet.png",
+  "parts_count": 31,
+  "parts": [
+    {
+      "id": "boss01_storm_herald_master_assembled",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_master_assembled.png",
+      "size_px": [
+        468,
+        592
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        0,
+        0,
+        468,
+        592
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_staff",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_staff.png",
+      "size_px": [
+        120,
+        591
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        385,
+        0,
+        505,
+        600
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_crown",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_crown.png",
+      "size_px": [
+        105,
+        140
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        530,
+        20,
+        675,
+        160
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_head_neutral",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_head_neutral.png",
+      "size_px": [
+        155,
+        173
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        680,
+        35,
+        835,
+        245
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_hair_back",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_hair_back.png",
+      "size_px": [
+        176,
+        198
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        820,
+        35,
+        1024,
+        270
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_head_front_alt",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_head_front_alt.png",
+      "size_px": [
+        185,
+        195
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        515,
+        145,
+        700,
+        340
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_beard_front",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_beard_front.png",
+      "size_px": [
+        102,
+        130
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        700,
+        225,
+        820,
+        355
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_pauldron_l",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_pauldron_l.png",
+      "size_px": [
+        215,
+        215
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        515,
+        340,
+        730,
+        555
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_pauldron_r",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_pauldron_r.png",
+      "size_px": [
+        204,
+        202
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        770,
+        340,
+        1024,
+        555
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_torso",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_torso.png",
+      "size_px": [
+        420,
+        305
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        405,
+        500,
+        825,
+        805
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_upperarm_l",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_upperarm_l.png",
+      "size_px": [
+        145,
+        160
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        115,
+        575,
+        260,
+        735
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_upperarm_r",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_upperarm_r.png",
+      "size_px": [
+        140,
+        175
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        250,
+        570,
+        390,
+        745
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_hand_staffgrip",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_hand_staffgrip.png",
+      "size_px": [
+        139,
+        173
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        0,
+        625,
+        150,
+        800
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_hand_open_l",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_hand_open_l.png",
+      "size_px": [
+        165,
+        160
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        285,
+        655,
+        450,
+        815
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_forearm_r",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_forearm_r.png",
+      "size_px": [
+        155,
+        205
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        775,
+        575,
+        930,
+        780
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_hand_open_r",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_hand_open_r.png",
+      "size_px": [
+        141,
+        175
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        865,
+        650,
+        1024,
+        825
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_hand_command",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_hand_command.png",
+      "size_px": [
+        91,
+        143
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        905,
+        585,
+        1024,
+        760
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_waist",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_waist.png",
+      "size_px": [
+        325,
+        150
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        450,
+        755,
+        790,
+        905
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_mantle_l",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_mantle_l.png",
+      "size_px": [
+        287,
+        480
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        0,
+        760,
+        290,
+        1240
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_robe_front_center",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_robe_front_center.png",
+      "size_px": [
+        250,
+        425
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        210,
+        820,
+        460,
+        1245
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_mantle_back",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_mantle_back.png",
+      "size_px": [
+        435,
+        375
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        385,
+        875,
+        820,
+        1250
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_mantle_r",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_mantle_r.png",
+      "size_px": [
+        227,
+        440
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        790,
+        795,
+        1024,
+        1235
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_robe_front_l",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_robe_front_l.png",
+      "size_px": [
+        256,
+        332
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        0,
+        1180,
+        260,
+        1536
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_robe_front_mid",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_robe_front_mid.png",
+      "size_px": [
+        275,
+        392
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        195,
+        1120,
+        470,
+        1536
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_robe_front_r",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_robe_front_r.png",
+      "size_px": [
+        320,
+        343
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        370,
+        1170,
+        690,
+        1536
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_eye_glow",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_eye_glow.png",
+      "size_px": [
+        140,
+        90
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        600,
+        1220,
+        760,
+        1320
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_core_gem",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_core_gem.png",
+      "size_px": [
+        125,
+        145
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        575,
+        1280,
+        700,
+        1425
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_lightning_vfx_01",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_lightning_vfx_01.png",
+      "size_px": [
+        130,
+        268
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        670,
+        1240,
+        800,
+        1536
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_lightning_vfx_02",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_lightning_vfx_02.png",
+      "size_px": [
+        140,
+        278
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        760,
+        1230,
+        900,
+        1536
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_lightning_vfx_03",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_lightning_vfx_03.png",
+      "size_px": [
+        150,
+        294
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        850,
+        1230,
+        1000,
+        1536
+      ]
+    },
+    {
+      "id": "boss01_storm_herald_staff_orb_vfx",
+      "file": "Art/Enemies/Storm_Herald/Rig/Parts/boss01_storm_herald_staff_orb_vfx.png",
+      "size_px": [
+        110,
+        204
+      ],
+      "pivot_recommendation": [
+        0.5,
+        0.5
+      ],
+      "source_box": [
+        900,
+        1320,
+        1024,
+        1536
+      ]
+    }
+  ],
+  "idle": {
+    "clip_id": "boss01_storm_herald_idle",
+    "status": "prototype_idle_from_locked_master",
+    "frame_count": 12,
+    "fps": 10,
+    "loop": true,
+    "frame_px": [
+      768,
+      1024
+    ],
+    "sheet_layout": [
+      4,
+      3
+    ],
+    "sheet_px": [
+      3072,
+      3072
+    ],
+    "pivot": [
+      0.5,
+      0.0
+    ],
+    "sheet": "Art/Enemies/Storm_Herald/Animation/Idle/boss01_storm_herald_idle_sheet.png",
+    "preview_gif": "Preview/boss01_storm_herald_idle_preview.gif",
+    "preview_apng": "Preview/boss01_storm_herald_idle_preview_apng.png"
+  },
+  "unity_import": {
+    "Texture Type": "Sprite (2D and UI)",
+    "Sprite Mode": "Multiple",
+    "Alpha Is Transparency": true,
+    "Slice": "Grid by Cell Size",
+    "Cell Size": [
+      768,
+      1024
+    ],
+    "Pivot": "Bottom Center",
+    "Pixels Per Unit": 100,
+    "Filter Mode": "Bilinear",
+    "Wrap Mode": "Clamp",
+    "Compression": "None while editing; High Quality for build"
+  },
+  "note": "The rig components were auto-extracted from the supplied presentation sheet. They have real RGBA transparency, but production rigging may still require manual edge cleanup and additional hidden overlap at joints."
+}

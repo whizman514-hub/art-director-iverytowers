@@ -1,0 +1,732 @@
+{
+  "schema_version": "1.0",
+  "project": "Matchmancer: Soulstream Siege",
+  "character_id": "hero01",
+  "display_name": "Vampyl Shandor Aristocrat",
+  "format": "PNG RGBA",
+  "frame_size": {
+    "width": 512,
+    "height": 512
+  },
+  "sheet_layout": {
+    "columns": 3,
+    "rows": 2,
+    "width": 1536,
+    "height": 1024
+  },
+  "pivot": {
+    "x": 0.5,
+    "y": 0.0,
+    "name": "bottom_center"
+  },
+  "pixels_per_unit": 100,
+  "animations": [
+    {
+      "id": "hero01_idle",
+      "action": "idle",
+      "sheet": "Sheets/hero01_idle_sheet.png",
+      "frame_count": 6,
+      "fps": 8,
+      "loop": true,
+      "sheet_sha256": "16fa697e7c9fc8ce769957e3f567e667ce104d30d889da18df2dee87bd1a3535",
+      "frames": [
+        {
+          "index": 0,
+          "filename": "Frames/hero01_idle_00.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "4bed7ae8c626e46abb677224dae758909657005422e30020f848d468f901972e"
+        },
+        {
+          "index": 1,
+          "filename": "Frames/hero01_idle_01.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "8d5cf37afa8f10a55c862fd4f216707684082af4f63d9642cd74adfbe3357c0f"
+        },
+        {
+          "index": 2,
+          "filename": "Frames/hero01_idle_02.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "a779d9276a81df771a27143d7e967b321d3df570d0d0c441f4ce4ca1c30fd572"
+        },
+        {
+          "index": 3,
+          "filename": "Frames/hero01_idle_03.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "f85652f3be2565777159785024544de22b10ca2ee9e51a33c46d5befc37a757d"
+        },
+        {
+          "index": 4,
+          "filename": "Frames/hero01_idle_04.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "c54441a2445e52641f1416713b1db86d91dd1907c4f51d8b244eff5854147ec1"
+        },
+        {
+          "index": 5,
+          "filename": "Frames/hero01_idle_05.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "124d9ed1664e7cc73c923776e3fe5374264576bd74a9ef0a02b9a27cd61ba64f"
+        }
+      ]
+    },
+    {
+      "id": "hero01_attack",
+      "action": "attack",
+      "sheet": "Sheets/hero01_attack_sheet.png",
+      "frame_count": 6,
+      "fps": 12,
+      "loop": false,
+      "sheet_sha256": "07ffbd2c14a7c14f239e30e2d697f9d7e3a803f91df9a85b58c7e9424f8df86a",
+      "frames": [
+        {
+          "index": 0,
+          "filename": "Frames/hero01_attack_00.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "33e39271bf049675a172892bedc0c18967470a5f79851c75453e590cdb2a2394"
+        },
+        {
+          "index": 1,
+          "filename": "Frames/hero01_attack_01.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "1b992ac618e723b0b562ba807279136f7bb60961c4bf65fc5d4d022ff1c6073b"
+        },
+        {
+          "index": 2,
+          "filename": "Frames/hero01_attack_02.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "5b1314860880ca45cec71a650b08804d510ae63ed5f7eecccaec3d194d9eeeb9"
+        },
+        {
+          "index": 3,
+          "filename": "Frames/hero01_attack_03.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "b1f769260ba337f78ff68ee13ce9062fb38b8978ea0c35c1b6ca53bb6e20adf5"
+        },
+        {
+          "index": 4,
+          "filename": "Frames/hero01_attack_04.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "5d7ca3898a2ca1c73ef0bdc2ec33af92636c5368a0ecde52a33944a890ae3828"
+        },
+        {
+          "index": 5,
+          "filename": "Frames/hero01_attack_05.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "8e38dd4880bcdc02efacff43b8d41528405ce95b23e32308939f7433dbe8d708"
+        }
+      ]
+    },
+    {
+      "id": "hero01_gethit",
+      "action": "gethit",
+      "sheet": "Sheets/hero01_gethit_sheet.png",
+      "frame_count": 6,
+      "fps": 12,
+      "loop": false,
+      "sheet_sha256": "4670611867481ef6265cc481fdc5ae0291ccd5ee12c7a69f20c42823e52cb3f7",
+      "frames": [
+        {
+          "index": 0,
+          "filename": "Frames/hero01_gethit_00.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "fe50312aa84bd7c8932e68284de79f9a0e926fa33bd1de6d733ab0df8e1a8b54"
+        },
+        {
+          "index": 1,
+          "filename": "Frames/hero01_gethit_01.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "af9cd969faba1b3c86da207fff67aee353dc7416fa319949075da9d6915dc783"
+        },
+        {
+          "index": 2,
+          "filename": "Frames/hero01_gethit_02.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "fd01b60dd8b6ebc2be7ec86d7ce5a3666bae9dd991e8ae4dd3d137285590171c"
+        },
+        {
+          "index": 3,
+          "filename": "Frames/hero01_gethit_03.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "6662ec91f457040e1088ee26fc5ec23ea80aa3f8f5d3af59dc31d1e0819ba6b5"
+        },
+        {
+          "index": 4,
+          "filename": "Frames/hero01_gethit_04.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "b9635e9389b84b3b5f8fee07ca49e5ea56acb9421a3db97e0e04cb577c41f18f"
+        },
+        {
+          "index": 5,
+          "filename": "Frames/hero01_gethit_05.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "100e0b733e0964cdb8eba1d1f78b731d292c90be38f3061b6b18d35658d955a2"
+        }
+      ]
+    },
+    {
+      "id": "hero01_death",
+      "action": "death",
+      "sheet": "Sheets/hero01_death_sheet.png",
+      "frame_count": 6,
+      "fps": 8,
+      "loop": false,
+      "sheet_sha256": "d4edb79faae9af9d370009f8eb1a9014c0a9f5c4ef20a28482b03f90abb41c39",
+      "frames": [
+        {
+          "index": 0,
+          "filename": "Frames/hero01_death_00.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "7057d3754788ba5ce77ed340cc22600de074660f47df5f4ed583dc3675aa4c3f"
+        },
+        {
+          "index": 1,
+          "filename": "Frames/hero01_death_01.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "e51e3be0acd807ff8bcea703d46d38cf198ba08041ae9540bb99c4c8dd06ca59"
+        },
+        {
+          "index": 2,
+          "filename": "Frames/hero01_death_02.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "c7a7412395a66386113e5246e630404f1198cc09cdd16891f4b64d8704161349"
+        },
+        {
+          "index": 3,
+          "filename": "Frames/hero01_death_03.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "2ffe0c55e6586803df0aa4546646375b15fa2419d6760eafa2a60eba5c0122ff"
+        },
+        {
+          "index": 4,
+          "filename": "Frames/hero01_death_04.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "d8b3c87d1e53af7a93d231047ae3364b50439e38757f16119303286e3e86b768"
+        },
+        {
+          "index": 5,
+          "filename": "Frames/hero01_death_05.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "97a9dd948ec24f15bfe75500b693beca5e4d189e8585bf457601d7369cb7902a"
+        }
+      ]
+    },
+    {
+      "id": "hero01_passive",
+      "action": "passive",
+      "sheet": "Sheets/hero01_passive_sheet.png",
+      "frame_count": 6,
+      "fps": 8,
+      "loop": true,
+      "sheet_sha256": "789310d21465dfdce240c1c10e19e334d32ed5831fa0bfb6666dbc4eae4b867f",
+      "frames": [
+        {
+          "index": 0,
+          "filename": "Frames/hero01_passive_00.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "14d231d68ee1b2be50ea0e7137ed30ee11a169a7053f9f6c32d2818eafc76e6c"
+        },
+        {
+          "index": 1,
+          "filename": "Frames/hero01_passive_01.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "6c8e5fc28e08fa1a4af7fb07863fef633ffa757b6f8ebab4d0b941e0b0e3424a"
+        },
+        {
+          "index": 2,
+          "filename": "Frames/hero01_passive_02.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "bae86ea6be9a8567cb85e31bad41d80ae6c2523dd2bcfd884776290ae7181a8e"
+        },
+        {
+          "index": 3,
+          "filename": "Frames/hero01_passive_03.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "cfd87a901a5fec251043ebfe1a71e7eac7d53a0ffb3f26081d254867fb27d61e"
+        },
+        {
+          "index": 4,
+          "filename": "Frames/hero01_passive_04.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "dd214aace8bbbdfaeeb6920a194b4f5a75bc678e7da6169628edf5a5b33358b4"
+        },
+        {
+          "index": 5,
+          "filename": "Frames/hero01_passive_05.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "2a22d32392f25426c26226fcac3f5c4d2aa2fa05dca08b71138eb6a1949e9f53"
+        }
+      ]
+    },
+    {
+      "id": "hero01_active",
+      "action": "active",
+      "sheet": "Sheets/hero01_active_sheet.png",
+      "frame_count": 6,
+      "fps": 12,
+      "loop": false,
+      "sheet_sha256": "d1e686b20efa2de18be57ae753c9736c4d1b6930c6d3afa1d63d83ba8fa4bc3e",
+      "frames": [
+        {
+          "index": 0,
+          "filename": "Frames/hero01_active_00.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "966acf05ba36922218fb34d580cf4f151fa054f3d7a1894b2ad89004ff50c52f"
+        },
+        {
+          "index": 1,
+          "filename": "Frames/hero01_active_01.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "500d4ad6a65ab3c846158c7454399294560b0e75f8a3b08935955de1280c5862"
+        },
+        {
+          "index": 2,
+          "filename": "Frames/hero01_active_02.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "86614f062662f8229d1d971f4c127fed7b79c2613c49e0f77020a9bd98f79acf"
+        },
+        {
+          "index": 3,
+          "filename": "Frames/hero01_active_03.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "9b58897ad6a9a2a8fce3244b8f0eb1fa63ce8432e2070fb8b8ba633035fd6c51"
+        },
+        {
+          "index": 4,
+          "filename": "Frames/hero01_active_04.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "e3ec5e1a6099b21674697b5b3947dfc0a55c76f9feca428158978a8d23ab5394"
+        },
+        {
+          "index": 5,
+          "filename": "Frames/hero01_active_05.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "99422a582a8ebd5127c3632b5384943541252725e7e13172facc050be4f43425"
+        }
+      ]
+    },
+    {
+      "id": "hero01_heal",
+      "action": "heal",
+      "sheet": "Sheets/hero01_heal_sheet.png",
+      "frame_count": 6,
+      "fps": 10,
+      "loop": false,
+      "sheet_sha256": "fc1967383e37d9725c95d88c4c0d9f869f80c295e96b386ce96de34ffae45677",
+      "frames": [
+        {
+          "index": 0,
+          "filename": "Frames/hero01_heal_00.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "d5b6fab6810b1347ca0320f290e18f1f065af74d7938c62c54f8006a83bd0ebf"
+        },
+        {
+          "index": 1,
+          "filename": "Frames/hero01_heal_01.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "65b1deae3dd78c41d483d589ee521d04ea5e63cf25bd19768ccf2aa1ded9c1e3"
+        },
+        {
+          "index": 2,
+          "filename": "Frames/hero01_heal_02.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 0,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "9611180bafd79fdafd49645a8571ef016774607da1fc30b3d7b7ed7cc3e97d5c"
+        },
+        {
+          "index": 3,
+          "filename": "Frames/hero01_heal_03.png",
+          "sheet_rect": {
+            "x": 0,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "03b0019f88823dc8d76a18909cc38e53712ca7b357dd368492eabf337efa4ac7"
+        },
+        {
+          "index": 4,
+          "filename": "Frames/hero01_heal_04.png",
+          "sheet_rect": {
+            "x": 512,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "22d553c3466b53d4c15ab168c92fe4c2961ef545b235de9b0a6315e7fdb2b05b"
+        },
+        {
+          "index": 5,
+          "filename": "Frames/hero01_heal_05.png",
+          "sheet_rect": {
+            "x": 1024,
+            "y": 512,
+            "width": 512,
+            "height": 512
+          },
+          "pivot": {
+            "x": 0.5,
+            "y": 0.0
+          },
+          "sha256": "5ef46e4bf50e2a726d2a584062d661b7cf915066751d904e692ff0ed2b6b1a2d"
+        }
+      ]
+    }
+  ]
+}

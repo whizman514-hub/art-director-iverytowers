@@ -1,0 +1,7 @@
+frame,filename,phase,duration_ms,unity_event,pivot_x,pivot_y
+1,enemy02_iron_ghoul_attack_concept_01.png,anticipation,180,attack_start,0.5,0.0
+2,enemy02_iron_ghoul_attack_concept_02.png,windup_lift,130,,0.5,0.0
+3,enemy02_iron_ghoul_attack_concept_03.png,windup_peak,110,,0.5,0.0
+4,enemy02_iron_ghoul_attack_concept_04.png,downswing,85,,0.5,0.0
+5,enemy02_iron_ghoul_attack_concept_05.png,impact,150,damage_event,0.5,0.0
+6,enemy02_iron_ghoul_attack_concept_06.png,recovery,230,attack_end,0.5,0.0
