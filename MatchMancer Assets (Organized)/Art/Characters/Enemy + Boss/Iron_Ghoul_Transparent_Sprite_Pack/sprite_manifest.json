@@ -1,0 +1,109 @@
+{
+  "character": "Iron Ghoul",
+  "format": "PNG RGBA",
+  "sheet_layout": {
+    "columns": 3,
+    "rows": 2
+  },
+  "frame_size": [
+    512,
+    512
+  ],
+  "pivot_recommendation": [
+    0.5,
+    0.0
+  ],
+  "unity_import": {
+    "Texture Type": "Sprite (2D and UI)",
+    "Sprite Mode": "Multiple",
+    "Alpha Is Transparency": true,
+    "Filter Mode": "Bilinear",
+    "Compression": "None while editing; High Quality for build"
+  },
+  "actions": {
+    "idle": {
+      "sheet": "Sheets/iron_ghoul_idle_sheet.png",
+      "frames": [
+        "Frames/idle/iron_ghoul_idle_01.png",
+        "Frames/idle/iron_ghoul_idle_02.png",
+        "Frames/idle/iron_ghoul_idle_03.png",
+        "Frames/idle/iron_ghoul_idle_04.png",
+        "Frames/idle/iron_ghoul_idle_05.png",
+        "Frames/idle/iron_ghoul_idle_06.png"
+      ],
+      "frame_count": 6
+    },
+    "attack": {
+      "sheet": "Sheets/iron_ghoul_attack_sheet.png",
+      "frames": [
+        "Frames/attack/iron_ghoul_attack_01.png",
+        "Frames/attack/iron_ghoul_attack_02.png",
+        "Frames/attack/iron_ghoul_attack_03.png",
+        "Frames/attack/iron_ghoul_attack_04.png",
+        "Frames/attack/iron_ghoul_attack_05.png",
+        "Frames/attack/iron_ghoul_attack_06.png"
+      ],
+      "frame_count": 6
+    },
+    "gethit": {
+      "sheet": "Sheets/iron_ghoul_gethit_sheet.png",
+      "frames": [
+        "Frames/gethit/iron_ghoul_gethit_01.png",
+        "Frames/gethit/iron_ghoul_gethit_02.png",
+        "Frames/gethit/iron_ghoul_gethit_03.png",
+        "Frames/gethit/iron_ghoul_gethit_04.png",
+        "Frames/gethit/iron_ghoul_gethit_05.png",
+        "Frames/gethit/iron_ghoul_gethit_06.png"
+      ],
+      "frame_count": 6
+    },
+    "death": {
+      "sheet": "Sheets/iron_ghoul_death_sheet.png",
+      "frames": [
+        "Frames/death/iron_ghoul_death_01.png",
+        "Frames/death/iron_ghoul_death_02.png",
+        "Frames/death/iron_ghoul_death_03.png",
+        "Frames/death/iron_ghoul_death_04.png",
+        "Frames/death/iron_ghoul_death_05.png",
+        "Frames/death/iron_ghoul_death_06.png"
+      ],
+      "frame_count": 6
+    },
+    "slam": {
+      "sheet": "Sheets/iron_ghoul_slam_sheet.png",
+      "frames": [
+        "Frames/slam/iron_ghoul_slam_01.png",
+        "Frames/slam/iron_ghoul_slam_02.png",
+        "Frames/slam/iron_ghoul_slam_03.png",
+        "Frames/slam/iron_ghoul_slam_04.png",
+        "Frames/slam/iron_ghoul_slam_05.png",
+        "Frames/slam/iron_ghoul_slam_06.png"
+      ],
+      "frame_count": 6
+    },
+    "heavy_attack": {
+      "sheet": "Sheets/iron_ghoul_heavy_attack_sheet.png",
+      "frames": [
+        "Frames/heavy_attack/iron_ghoul_heavy_attack_01.png",
+        "Frames/heavy_attack/iron_ghoul_heavy_attack_02.png",
+        "Frames/heavy_attack/iron_ghoul_heavy_attack_03.png",
+        "Frames/heavy_attack/iron_ghoul_heavy_attack_04.png",
+        "Frames/heavy_attack/iron_ghoul_heavy_attack_05.png",
+        "Frames/heavy_attack/iron_ghoul_heavy_attack_06.png"
+      ],
+      "frame_count": 6
+    },
+    "ember_core": {
+      "sheet": "Sheets/iron_ghoul_ember_core_sheet.png",
+      "frames": [
+        "Frames/ember_core/iron_ghoul_ember_core_01.png",
+        "Frames/ember_core/iron_ghoul_ember_core_02.png",
+        "Frames/ember_core/iron_ghoul_ember_core_03.png",
+        "Frames/ember_core/iron_ghoul_ember_core_04.png",
+        "Frames/ember_core/iron_ghoul_ember_core_05.png",
+        "Frames/ember_core/iron_ghoul_ember_core_06.png"
+      ],
+      "frame_count": 6
+    }
+  }
+}
